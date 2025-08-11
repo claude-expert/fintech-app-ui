@@ -32,7 +32,7 @@ class ActionBtns extends StatelessWidget {
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        IconButton(
+        IconButton.outlined(
           onPressed: () {},
           icon: Icon(icon, color: Color.fromARGB(255, 16, 80, 98)),
         ),

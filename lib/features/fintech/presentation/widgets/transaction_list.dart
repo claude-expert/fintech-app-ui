@@ -26,9 +26,33 @@ class TransactionList extends StatelessWidget {
               backgroundColor: Color.fromARGB(255, 239, 243, 245),
               child: Icon(Icons.fitness_center, color: Colors.purpleAccent),
             ),
-            title: Text('Flutterwave'),
-            subtitle: Text('Transfer'),
-            trailing: Text('N2,000'),
+            title: Text('Gym'),
+            subtitle: Text('Payment'),
+            trailing: Text('-\$45.99'),
+          ),
+
+          Divider(color: Colors.grey[200]),
+
+          ListTile(
+            leading: CircleAvatar(
+              backgroundColor: Color.fromARGB(255, 239, 243, 245),
+              child: Icon(Icons.account_balance, color: Colors.green),
+            ),
+            title: Text('Bank of America'),
+            subtitle: Text('Deposit'),
+            trailing: Text('\$1,320.00', style: TextStyle(color: Colors.green)),
+          ),
+
+          Divider(color: Colors.grey[200]),
+
+          ListTile(
+            leading: CircleAvatar(
+              backgroundColor: Color.fromARGB(255, 239, 243, 245),
+              child: Icon(Icons.send, color: Colors.orangeAccent),
+            ),
+            title: Text('To David Chibueze'),
+            subtitle: Text('Sent'),
+            trailing: Text('\$499.00'),
           ),
         ],
       ),
