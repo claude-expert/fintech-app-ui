@@ -1,6 +1,8 @@
 import 'package:fintech_flutter_ui/core/common/theme/app_color.dart';
 import 'package:fintech_flutter_ui/core/constants/app_string.dart';
+import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/action_btns.dart';
 import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/credit_card.dart';
+import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/transaction_list.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatelessWidget {
@@ -56,6 +58,15 @@ class HomePage extends StatelessWidget {
                   Container(
                     margin: EdgeInsets.only(top: 165),
                     color: AppColor.white,
+                    child: Column(
+                      children: [
+                        SizedBox(height: 110),
+
+                        ActionBtns(),
+
+                        TransactionList(),
+                      ],
+                    ),
                   ),
 
                   Positioned(top: 20, left: 25, right: 25, child: CreditCard()),
