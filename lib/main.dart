@@ -1,4 +1,4 @@
-import 'package:fintech_flutter_ui/app.dart';
+import 'app.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 

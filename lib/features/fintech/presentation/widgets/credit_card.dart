@@ -1,4 +1,3 @@
-import 'package:fintech_flutter_ui/core/common/theme/app_color.dart';
 import 'package:fintech_flutter_ui/core/constants/app_image_url.dart';
 import 'package:flutter/material.dart';
 
@@ -7,46 +6,55 @@ class CreditCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      height: 220,
+    return Container(
+      height: 200,
+      decoration: BoxDecoration(
+        borderRadius: BorderRadiusGeometry.circular(20),
+      ),
       child: ClipRRect(
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadiusGeometry.circular(20),
         child: Column(
           children: [
             Expanded(
               flex: 2,
               child: Container(
+                width: double.infinity,
                 color: Colors.black,
                 child: Stack(
                   children: [
                     Positioned(
-                      top: 16,
-                      left: 16,
+                      top: 20,
+                      left: 20,
+
                       child: Image.asset(
                         AppImageUrl.chip,
-                        height: 40,
-                        width: 40,
-                        color: AppColor.white,
+                        color: Colors.white,
+                        fit: BoxFit.cover,
+                        height: 35,
+                        width: 35,
                       ),
                     ),
 
                     Positioned(
-                      top: 25,
+                      top: 28,
                       left: 70,
+
                       child: Image.asset(
                         AppImageUrl.wifi1,
-                        height: 20,
-                        width: 20,
-                        color: AppColor.white,
+                        color: Colors.white,
+                        fit: BoxFit.cover,
+                        height: 18,
+                        width: 18,
                       ),
                     ),
 
                     Positioned(
-                      bottom: 16,
-                      left: 16,
+                      bottom: 10,
+                      left: 20,
+
                       child: Text(
-                        '**** **** **** 1234',
-                        style: TextStyle(color: AppColor.white, fontSize: 18),
+                        '**** **** **** 1828',
+                        style: TextStyle(color: Colors.white, fontSize: 20),
                       ),
                     ),
                   ],
@@ -57,32 +65,37 @@ class CreditCard extends StatelessWidget {
             Expanded(
               flex: 1,
               child: Container(
-                color: AppColor.scaffoldBackgroundColor,
-                padding: EdgeInsets.symmetric(horizontal: 16),
+                padding: EdgeInsets.symmetric(horizontal: 20),
+                width: double.infinity,
+                color: const Color.fromARGB(255, 19, 91, 149),
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
+
                   children: [
                     Text(
-                      '\$10,250.00',
+                      '\$10,302.00',
                       style: TextStyle(
-                        fontWeight: FontWeight.bold,
-                        fontSize: 24,
                         color: Colors.white,
+                        fontSize: 25,
+                        fontWeight: FontWeight.bold,
                       ),
                     ),
 
                     Row(
+                      mainAxisAlignment: MainAxisAlignment.start,
                       children: [
                         CircleAvatar(
                           radius: 15,
-                          backgroundColor: Colors.white.withOpacity(0.9),
+                          backgroundColor: Colors.white.withValues(alpha: 0.7),
                         ),
 
                         Transform.translate(
                           offset: Offset(-10, 0),
                           child: CircleAvatar(
                             radius: 15,
-                            backgroundColor: Colors.white.withOpacity(0.9),
+                            backgroundColor: Colors.white.withValues(
+                              alpha: 0.8,
+                            ),
                           ),
                         ),
                       ],
