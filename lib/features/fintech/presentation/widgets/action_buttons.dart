@@ -1,4 +1,6 @@
+import 'package:fintech_flutter_ui/core/utils/screen_sizer.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class ActionButtons extends StatelessWidget {
   const ActionButtons({super.key});
@@ -6,12 +8,12 @@ class ActionButtons extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 28),
+      padding: EdgeInsets.symmetric(horizontal: 28.w),
       child: Container(
-        height: 100,
+        height: 100.h,
         decoration: BoxDecoration(
           color: Colors.grey[100],
-          borderRadius: BorderRadius.circular(10),
+          borderRadius: BorderRadius.circular(sr(10)),
         ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceAround,
@@ -35,9 +37,12 @@ class ActionButtons extends StatelessWidget {
         children: [
           IconButton.outlined(onPressed: () {}, icon: Icon(icon)),
 
-          SizedBox(height: 8),
+          SizedBox(height: 8.h),
 
-          Text(title, style: TextStyle(color: Colors.black, fontSize: 13)),
+          Text(
+            title,
+            style: TextStyle(color: Colors.black, fontSize: 13.sp),
+          ),
         ],
       );
 }

@@ -1,8 +1,8 @@
-import 'package:fintech_flutter_ui/core/utils/screen_sizer.dart';
 import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/action_buttons.dart';
 import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/credit_card.dart';
 import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/transaction_list.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -12,8 +12,6 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
-  int? _selectedIndex;
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -24,7 +22,7 @@ class _HomePageState extends State<HomePage> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+              padding: EdgeInsets.symmetric(horizontal: 14.w, vertical: 14.h),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
@@ -34,7 +32,7 @@ class _HomePageState extends State<HomePage> {
                       Text(
                         'Welcome back!',
                         style: TextStyle(
-                          fontSize: 16,
+                          fontSize: 16.sp,
                           fontWeight: FontWeight.bold,
                           color: Colors.white,
                         ),
@@ -43,7 +41,7 @@ class _HomePageState extends State<HomePage> {
                       Text(
                         'David Chibueze',
                         style: TextStyle(
-                          fontSize: 28,
+                          fontSize: 28.sp,
                           fontWeight: FontWeight.w600,
                           color: Colors.white,
                         ),
@@ -67,19 +65,19 @@ class _HomePageState extends State<HomePage> {
               child: Stack(
                 children: [
                   Container(
-                    margin: EdgeInsets.only(top: 150),
+                    margin: EdgeInsets.only(top: 150.h),
                     color: Colors.white,
 
                     child: Column(
                       children: [
-                        SizedBox(height: 100),
+                        SizedBox(height: 100.h),
 
                         ActionButtons(),
 
-                        SizedBox(height: 50),
+                        SizedBox(height: 50.h),
 
                         Padding(
-                          padding: const EdgeInsets.symmetric(horizontal: 14),
+                          padding: EdgeInsets.symmetric(horizontal: 14.w),
                           child: Column(
                             children: [
                               Row(
@@ -88,12 +86,12 @@ class _HomePageState extends State<HomePage> {
                                 children: [
                                   Text(
                                     'Today, Aug 20',
-                                    style: TextStyle(fontSize: 15),
+                                    style: TextStyle(fontSize: 15.sp),
                                   ),
 
                                   Text(
                                     'Recent Transactions',
-                                    style: TextStyle(fontSize: 15),
+                                    style: TextStyle(fontSize: 15.sp),
                                   ),
                                 ],
                               ),
@@ -101,7 +99,7 @@ class _HomePageState extends State<HomePage> {
                           ),
                         ),
 
-                        SizedBox(height: 20),
+                        SizedBox(height: 20.h),
 
                         TransactionList(),
                       ],
@@ -111,63 +109,6 @@ class _HomePageState extends State<HomePage> {
                   Positioned(top: 20, left: 25, right: 25, child: CreditCard()),
                 ],
               ),
-            ),
-          ],
-        ),
-      ),
-
-      bottomNavigationBar: BottomAppBar(
-        color: Colors.white,
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-          children: [
-            IconButton(
-              onPressed: () => setState(() => _selectedIndex = 0),
-              icon: Column(
-                children: [
-                  Icon(Icons.home),
-                  Text('Home', style: TextStyle(fontSize: 10)),
-                ],
-              ),
-              selectedIcon: Icon(Icons.home_outlined),
-            ),
-            IconButton(
-              onPressed: () => setState(() => _selectedIndex = 0),
-              icon: Column(
-                children: [
-                  Icon(Icons.credit_card),
-                  Text('My Cards', style: TextStyle(fontSize: 10)),
-                ],
-              ),
-              selectedIcon: Icon(Icons.credit_card_outlined),
-            ),
-
-            FloatingActionButton(
-              shape: CircleBorder(),
-              backgroundColor: const Color.fromARGB(255, 19, 91, 149),
-              onPressed: () {},
-              child: Icon(Icons.qr_code_scanner, color: Colors.white),
-            ),
-
-            IconButton(
-              onPressed: () => setState(() => _selectedIndex = 0),
-              icon: Column(
-                children: [
-                  Icon(Icons.home),
-                  Text('Activity', style: TextStyle(fontSize: 10)),
-                ],
-              ),
-              selectedIcon: Icon(Icons.home_outlined),
-            ),
-            IconButton(
-              onPressed: () => setState(() => _selectedIndex = 0),
-              icon: Column(
-                children: [
-                  Icon(Icons.person),
-                  Text('Profile', style: TextStyle(fontSize: 10)),
-                ],
-              ),
-              selectedIcon: Icon(Icons.person_outlined),
             ),
           ],
         ),
