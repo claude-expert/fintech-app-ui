@@ -1,13 +1,13 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+import 'app.dart';
 import 'features/fintech/presentation/pages/activity_page.dart';
 import 'features/fintech/presentation/pages/floating_page.dart';
 import 'features/fintech/presentation/pages/home_page.dart';
 import 'features/fintech/presentation/pages/my_card.dart';
 import 'features/fintech/presentation/pages/profile_page.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-
-import 'app.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
