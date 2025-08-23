@@ -5,6 +5,6 @@ class ProfilePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Center(child: Text('ProfilePage')));
+    return Scaffold(body: Center(child: Text('Profile')));
   }
 }

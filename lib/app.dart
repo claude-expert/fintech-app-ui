@@ -1,4 +1,4 @@
-import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/main_page.dart';
+import 'package:fintech_flutter_ui/main.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
