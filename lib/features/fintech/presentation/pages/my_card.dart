@@ -165,7 +165,7 @@ class FrontCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 240.h,
+      height: 200.h,
       decoration: BoxDecoration(
         borderRadius: BorderRadiusGeometry.circular(sr(20)),
       ),
