@@ -1,5 +1,5 @@
-import 'package:fintech_flutter_ui/core/constants/app_image_url.dart';
-import 'package:fintech_flutter_ui/core/utils/screen_sizer.dart';
+import '../../../../core/constants/app_image_url.dart';
+import '../../../../core/utils/screen_sizer.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

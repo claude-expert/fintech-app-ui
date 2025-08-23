@@ -1,6 +1,6 @@
-import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/action_buttons.dart';
-import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/credit_card.dart';
-import 'package:fintech_flutter_ui/features/fintech/presentation/widgets/transaction_list.dart';
+import '../widgets/action_buttons.dart';
+import '../widgets/credit_card.dart';
+import '../widgets/transaction_list.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

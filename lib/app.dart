@@ -1,7 +1,7 @@
-import 'package:fintech_flutter_ui/main.dart';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+import 'main.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});

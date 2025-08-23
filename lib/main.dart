@@ -1,8 +1,8 @@
-import 'package:fintech_flutter_ui/features/fintech/presentation/pages/activity_page.dart';
-import 'package:fintech_flutter_ui/features/fintech/presentation/pages/floating_page.dart';
-import 'package:fintech_flutter_ui/features/fintech/presentation/pages/home_page.dart';
-import 'package:fintech_flutter_ui/features/fintech/presentation/pages/my_card.dart';
-import 'package:fintech_flutter_ui/features/fintech/presentation/pages/profile_page.dart';
+import 'features/fintech/presentation/pages/activity_page.dart';
+import 'features/fintech/presentation/pages/floating_page.dart';
+import 'features/fintech/presentation/pages/home_page.dart';
+import 'features/fintech/presentation/pages/my_card.dart';
+import 'features/fintech/presentation/pages/profile_page.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import 'app.dart';
